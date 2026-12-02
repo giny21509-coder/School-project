@@ -7,7 +7,7 @@ public class TaikButton : MonoBehaviour
     public GameObject Butter;
     public Flowchart flowchart;
     public string blockName = "互動";
-    public KeyCode interactkey = KeyCode.R;
+    public KeyCode interactkey = KeyCode.E;
     public bool isplayerInRange = false;
 
     [Header("Optional one-time interaction")]

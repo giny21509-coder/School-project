@@ -278,7 +278,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "E-\u958B\u9580\nR-\u4E92\u52D5\u7269\u4EF6\nTab-\u7B46\u8A18\u672C\u9801\u9762\r\nW/S/A/D-
+  m_text: "E-\u958B\u9580\nE-\u4E92\u52D5\u7269\u4EF6\nTab-\u7B46\u8A18\u672C\u9801\u9762\r\nW/S/A/D-
     \u4E0A\u4E0B\u5DE6\u53F3\u9375\nCtri-\u76F8\u6A5F\u958B\u555F\r\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 0f3dd0608aca34241ac53de10348af15, type: 2}

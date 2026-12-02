@@ -531,7 +531,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -8950883752861886050, guid: e688f240b3a277e4eb4b3f1c4efe98b1,
+  m_Sprite: {fileID: -2224474878120320963, guid: c6adaeeea3f52a74cbc7b3394595af54,
     type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -1444,7 +1444,7 @@ MonoBehaviour:
   Butter: {fileID: 224046644}
   flowchart: {fileID: 1243107849}
   blockName: "\u7DCA\u5F35\u9130\u5C45\u8B1B\u8A71"
-  interactkey: 114
+  interactkey: 101
   isplayerInRange: 0
   interactionStateKey: 
   objectsActiveAfterInteraction: []

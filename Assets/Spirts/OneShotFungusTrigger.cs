@@ -6,7 +6,7 @@ public class OneShotFungusTrigger : MonoBehaviour
     [Header("Trigger")]
     [SerializeField] private string playerTag = "Player";
     [SerializeField] private bool requireInteractKey = false;
-    [SerializeField] private KeyCode interactKey = KeyCode.R;
+    [SerializeField] private KeyCode interactKey = KeyCode.E;
 
     [Header("Fungus")]
     [SerializeField] private Flowchart flowchart;

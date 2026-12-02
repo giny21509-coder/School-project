@@ -1927,7 +1927,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OneShotFungusTrigger
   playerTag: Player
   requireInteractKey: 0
-  interactKey: 114
+  interactKey: 101
   flowchart: {fileID: 684963640}
   blockName: "\u770B\u898B\u8C93\u54AA\u52D5\u756B"
   promptUi: {fileID: 0}
@@ -2326,7 +2326,7 @@ SpriteRenderer:
   m_SortingLayer: 5
   m_SortingOrder: 2
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -8950883752861886050, guid: e688f240b3a277e4eb4b3f1c4efe98b1,
+  m_Sprite: {fileID: -2224474878120320963, guid: c6adaeeea3f52a74cbc7b3394595af54,
     type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -3357,7 +3357,7 @@ GameObject:
   - component: {fileID: 1326667341}
   - component: {fileID: 1326667340}
   m_Layer: 0
-  m_Name: "Ctrl \u62CD\u651D"
+  m_Name: "E \u4E92\u52D5"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3412,7 +3412,7 @@ SpriteRenderer:
   m_SortingLayer: 5
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 621695893053027999, guid: 77f3ef4b153494e4da06b304a58db980, type: 3}
+  m_Sprite: {fileID: -2224474878120320963, guid: c6adaeeea3f52a74cbc7b3394595af54, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -3432,7 +3432,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -6.91, y: -2.59, z: 0}
-  m_LocalScale: {x: 0.7620671, y: 0.7620671, z: 0.7620671}
+  m_LocalScale: {x: 0.0534949, y: 0.0534949, z: 0.0534949}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -3563,7 +3563,7 @@ MonoBehaviour:
   Butter: {fileID: 1081584907}
   flowchart: {fileID: 1911594235}
   blockName: "\u51B0\u7BB1\u5C0D\u8A71"
-  interactkey: 114
+  interactkey: 101
   isplayerInRange: 1
   interactionStateKey: 
   objectsActiveAfterInteraction: []
@@ -4252,7 +4252,7 @@ MonoBehaviour:
   Butter: {fileID: 870697829}
   flowchart: {fileID: 413990572}
   blockName: "\u5C0F\u8C93\u5C0D\u8A71"
-  interactkey: 114
+  interactkey: 101
   isplayerInRange: 0
   interactionStateKey: 
   objectsActiveAfterInteraction: []
@@ -6624,7 +6624,7 @@ PrefabInstance:
     - target: {fileID: 555025484671270838, guid: 2850ca49f004060438b20edd019822f7,
         type: 3}
       propertyPath: m_Name
-      value: "R\u5713\u5F62_0"
+      value: "E\u5713\u5F62_0"
       objectReference: {fileID: 0}
     - target: {fileID: 555025484671270838, guid: 2850ca49f004060438b20edd019822f7,
         type: 3}
@@ -6716,7 +6716,7 @@ MonoBehaviour:
   playerTag: Player
   wisherTarget: {fileID: 836512479970229777}
   triggerOnce: 1
-  interactKey: 306
+  interactKey: 101
   requireInteractKey: 1
   promptUi: {fileID: 1326667339}
   hidePromptAfterStarted: 1

@@ -32,9 +32,9 @@ public sealed class PrologueGuide : MonoBehaviour
 
     private string GetPrompt()
     {
-        if (spawner.CompletionReady) return "最後的等待｜靠近貓咪按 R 互動；Enter 繼續對話。";
+        if (spawner.CompletionReady) return "最後的等待｜靠近貓咪按 E 互動；Enter 繼續對話。";
         if (spawner.ImageCollected >= InnerWorldDistanceSpawner.TotalImages && !spawner.ItemCollected)
-            return "找到空碗｜F 切換拍攝模式；瞄準後按左鍵破霧、攻擊，靠近掉落的空碗按 R 收集。";
+            return "找到空碗｜F 切換拍攝模式；瞄準後按左鍵破霧、攻擊，靠近掉落的空碗按 E 收集。";
         return "尋找記憶｜記憶 " + spawner.ImageCollected + "/5　退霧 " + spawner.ImageDefeated
             + "/5｜WASD 移動；F 開關相機；滑鼠瞄準、左鍵拍攝；R 收集。";
     }

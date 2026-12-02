@@ -56,7 +56,7 @@ public class ItemPickup : MonoBehaviour
             if (!canInteract) return;
         }
 
-        if (isPlayerInRange && Input.GetKeyDown(KeyCode.R))
+        if (isPlayerInRange && Input.GetKeyDown(KeyCode.E))
         {
             PickUpItem();
         }
@@ -174,7 +174,7 @@ public class ItemPickup : MonoBehaviour
         {
             isPlayerInRange = true;
             string displayName = itemData == null ? gameObject.name : itemData.itemName;
-            Debug.Log($"靠近了 {displayName}，按 R 鍵可以撿起！");
+            Debug.Log($"靠近了 {displayName}，按 E 鍵可以撿起！");
         }
     }
 

@@ -10,7 +10,7 @@ public class LightStateMemory : MonoBehaviour
 
     [Header("Interaction")]
     [SerializeField] private string playerTag = "Player";
-    [SerializeField] private KeyCode interactKey = KeyCode.R;
+    [SerializeField] private KeyCode interactKey = KeyCode.E;
     [FormerlySerializedAs("interactHintUI")]
     [SerializeField] private GameObject hintWhenLightOn;
     [SerializeField] private GameObject hintWhenLightOff;

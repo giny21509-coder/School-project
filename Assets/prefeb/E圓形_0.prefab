@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 1471522335795709910}
   - component: {fileID: 92141649836549830}
   m_Layer: 0
-  m_Name: "R\u5713\u5F62_0"
+  m_Name: "E\u5713\u5F62_0"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -81,7 +81,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -8950883752861886050, guid: e688f240b3a277e4eb4b3f1c4efe98b1, type: 3}
+  m_Sprite: {fileID: 21300000, guid: af0368e0ec2b60c4da882b2536139e88, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0

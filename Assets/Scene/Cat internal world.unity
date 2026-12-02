@@ -765,8 +765,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 586.5, y: -38.369995}
-  m_SizeDelta: {x: 1106, y: 71}
+  m_AnchoredPosition: {x: 1107.9373, y: -69.557}
+  m_SizeDelta: {x: 421.2362, y: 139.11}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &157440072
 MonoBehaviour:
@@ -1495,7 +1495,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: -749864309, guid: ae03650196916484292f80c8abfd73fe, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -1532,8 +1532,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -1067.19, y: 1}
-  m_SizeDelta: {x: 1466.3, y: 351}
+  m_AnchoredPosition: {x: -1022, y: 1}
+  m_SizeDelta: {x: 1919.5, y: 508.0516}
   m_Pivot: {x: 0, y: 0}
 --- !u!1 &357282610
 GameObject:
@@ -3016,14 +3016,14 @@ RectTransform:
   m_GameObject: {fileID: 433014773}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.1741999, y: 1.2189999, z: 1}
+  m_LocalScale: {x: 1.1741999, y: 1.2068099, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 334526896}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: 250, y: 202}
+  m_AnchoredPosition: {x: -319, y: 242}
   m_SizeDelta: {x: 357, y: 435}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &433014775
@@ -3239,7 +3239,7 @@ MonoBehaviour:
   Butter: {fileID: 1414207121}
   flowchart: {fileID: 1787388987}
   blockName: "\u6700\u5F8C\u8C93\u54AA\u5C0D\u8A71"
-  interactkey: 114
+  interactkey: 101
   isplayerInRange: 0
   interactionStateKey: 
   objectsActiveAfterInteraction: []
@@ -12902,7 +12902,7 @@ RectTransform:
   m_GameObject: {fileID: 975525881}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.65359, y: 0.65359, z: 0.65359}
+  m_LocalScale: {x: 0.5288066, y: 0.5288066, z: 0.5288066}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1305575811}
@@ -12910,7 +12910,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 98, y: -76}
+  m_AnchoredPosition: {x: 102, y: -77}
   m_SizeDelta: {x: 840, y: 300}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &975525883
@@ -16445,8 +16445,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 0.78700006}
-  m_AnchoredPosition: {x: 176.7881, y: 15.176}
-  m_SizeDelta: {x: 2.8813, y: -5.346}
+  m_AnchoredPosition: {x: -199.16687, y: -6.524994}
+  m_SizeDelta: {x: -749.0288, y: -48.749}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1381439203
 MonoBehaviour:
@@ -16742,7 +16742,7 @@ SpriteRenderer:
   m_SortingLayer: 6
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -8950883752861886050, guid: e688f240b3a277e4eb4b3f1c4efe98b1,
+  m_Sprite: {fileID: -2224474878120320963, guid: c6adaeeea3f52a74cbc7b3394595af54,
     type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -17074,8 +17074,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 412, y: 0}
-  m_SizeDelta: {x: 200, y: 50}
+  m_AnchoredPosition: {x: 426.98865, y: 26.230286}
+  m_SizeDelta: {x: 334.8987, y: 102.4606}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1531415444
 MonoBehaviour:
@@ -17125,15 +17125,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 25
+  m_fontSizeBase: 25
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -20460,7 +20460,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -736, y: 192}
+  m_AnchoredPosition: {x: -754, y: 235}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!225 &2109533310
