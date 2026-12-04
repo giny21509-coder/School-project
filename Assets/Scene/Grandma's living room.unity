@@ -258,7 +258,7 @@ SpriteRenderer:
   m_SortingLayer: 5
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -8950883752861886050, guid: e688f240b3a277e4eb4b3f1c4efe98b1,
+  m_Sprite: {fileID: -2224474878120320963, guid: c6adaeeea3f52a74cbc7b3394595af54,
     type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -925,7 +925,7 @@ SpriteRenderer:
   m_SortingLayer: 5
   m_SortingOrder: 2
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -8950883752861886050, guid: e688f240b3a277e4eb4b3f1c4efe98b1,
+  m_Sprite: {fileID: -2224474878120320963, guid: c6adaeeea3f52a74cbc7b3394595af54,
     type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -2159,7 +2159,7 @@ SpriteRenderer:
   m_SortingLayer: 5
   m_SortingOrder: 2
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -8950883752861886050, guid: e688f240b3a277e4eb4b3f1c4efe98b1,
+  m_Sprite: {fileID: -2224474878120320963, guid: c6adaeeea3f52a74cbc7b3394595af54,
     type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -2372,7 +2372,7 @@ MonoBehaviour:
   Butter: {fileID: 307582150}
   flowchart: {fileID: 105992807}
   blockName: "\u8001\u7167\u7247\u5C0D\u8A71"
-  interactkey: 114
+  interactkey: 101
   isplayerInRange: 0
 --- !u!212 &1669500421
 SpriteRenderer:
@@ -2467,7 +2467,7 @@ MonoBehaviour:
   Butter: {fileID: 80214037}
   flowchart: {fileID: 105992807}
   blockName: "\u6728\u982D\u5BB6\u5177\u5C0D\u8A71"
-  interactkey: 114
+  interactkey: 101
   isplayerInRange: 0
 --- !u!61 &1675278224
 BoxCollider2D:
@@ -3623,7 +3623,7 @@ MonoBehaviour:
   Butter: {fileID: 1347540602}
   flowchart: {fileID: 105992807}
   blockName: "\u795E\u660E\u684C\u5C0D\u8A71"
-  interactkey: 114
+  interactkey: 101
   isplayerInRange: 0
 --- !u!1001 &7400000000000000001
 PrefabInstance:

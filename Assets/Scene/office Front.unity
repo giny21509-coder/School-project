@@ -697,12 +697,12 @@ PrefabInstance:
     - target: {fileID: 6651107933620957578, guid: 6a790ba04f57ad54ca47679a3101cfff,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.3271577
+      value: 2.2967668
       objectReference: {fileID: 0}
     - target: {fileID: 6651107933620957578, guid: 6a790ba04f57ad54ca47679a3101cfff,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.16794991
+      value: 0.31349993
       objectReference: {fileID: 0}
     - target: {fileID: 6651107933620957578, guid: 6a790ba04f57ad54ca47679a3101cfff,
         type: 3}
@@ -752,7 +752,7 @@ PrefabInstance:
     - target: {fileID: 8319041695650652044, guid: 6a790ba04f57ad54ca47679a3101cfff,
         type: 3}
       propertyPath: orthographic size
-      value: 4.285714
+      value: 5.142857
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1140,7 +1140,7 @@ PrefabInstance:
     - target: {fileID: 694923756513268951, guid: 5531fed2c06bd9c4e8c03c3576dca05e,
         type: 3}
       propertyPath: Lens.OrthographicSize
-      value: 4.6
+      value: 5.09
       objectReference: {fileID: 0}
     - target: {fileID: 694923756513268951, guid: 5531fed2c06bd9c4e8c03c3576dca05e,
         type: 3}
@@ -1150,12 +1150,12 @@ PrefabInstance:
     - target: {fileID: 2106978298141067267, guid: 5531fed2c06bd9c4e8c03c3576dca05e,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.3164446
+      value: 2.2990224
       objectReference: {fileID: 0}
     - target: {fileID: 2106978298141067267, guid: 5531fed2c06bd9c4e8c03c3576dca05e,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.258
+      value: -2.2972
       objectReference: {fileID: 0}
     - target: {fileID: 2106978298141067267, guid: 5531fed2c06bd9c4e8c03c3576dca05e,
         type: 3}
@@ -1521,8 +1521,12 @@ MonoBehaviour:
   Butter: {fileID: 0}
   flowchart: {fileID: 0}
   blockName: "\u76F8\u6A5F\u89F8\u767C\u5C0D\u8A71"
-  interactkey: 114
+  interactkey: 101
   isplayerInRange: 0
+  interactionStateKey: 
+  objectsActiveAfterInteraction: []
+  objectsInactiveAfterInteraction: []
+  allowMouseClick: 0
 --- !u!114 &1230626951
 MonoBehaviour:
   m_ObjectHideFlags: 0

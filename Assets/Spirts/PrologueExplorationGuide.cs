@@ -78,20 +78,20 @@ public sealed class PrologueExplorationGuide : MonoBehaviour
                 if (GameDataManager.isItemUnlocked) return "查看桌上的委託單（R），再從左側門出發（E）。";
                 return GameProgressState.GetInt("OfficeWindowOpened") == 1
                     ? "從右側門前往走廊（E），回房間尋找相機。"
-                    : "沿桌邊繞行，靠近窗戶按 R 開窗。";
+                    : "沿桌邊繞行，靠近窗戶按 E 開窗。";
             case "corridor": return "右側是房間，左側是事務所；靠近門按 E。";
             case "room": return GameDataManager.isItemUnlocked
                 ? "看完桌邊的筆記後，從門口返回事務所（E）。"
                 : "查看右側桌上的相機（R）；看完筆記後返回事務所。";
             case "office Front": return "沿街向右，前往委託單上的住宅區。";
-            case "Neighborhood": return "向右尋找鄰居，靠近後按 R 詢問。";
+            case "Neighborhood": return "向右尋找鄰居，靠近後按 E 詢問。";
             case "Neighborhood  Cat Run": return "向右追蹤黑影；道路盡頭按 E 前往奶奶家。";
             case "Grandma's house In front": return "靠近右側大門，按 E 進屋。";
             case "Grandma's living room": return "調查屋內的生活痕跡；從右下方前往廚房（E）。";
             case "Grandma s kitchen":
                 foreach (var target in FindObjectsByType<WisherPhotoTarget>(FindObjectsSortMode.None))
                     if (target.gameObject.scene == SceneManager.GetActiveScene() && target.FullyRevealed)
-                        return "貓咪已顯形｜靠近貓咪按 R，繼續調查牠的記憶。";
+                        return "貓咪已顯形｜靠近貓咪按 E，繼續調查牠的記憶。";
                 return "靠近黑影按左 Ctrl 使用相機，瞄準後按滑鼠左鍵拍攝。";
             default: return null;
         }

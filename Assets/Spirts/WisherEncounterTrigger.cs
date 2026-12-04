@@ -8,7 +8,7 @@ public class WisherEncounterTrigger : MonoBehaviour
     [SerializeField] private bool triggerOnce = true;
 
     [Header("Input")]
-    [SerializeField] private KeyCode interactKey = KeyCode.LeftControl;
+    [SerializeField] private KeyCode interactKey = KeyCode.E;
     [SerializeField] private bool requireInteractKey = true;
 
     [Header("Prompt UI")]

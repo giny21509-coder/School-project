@@ -5,7 +5,8 @@ using UnityEngine.Events;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
-public class InventoryItemClickDetail : MonoBehaviour, IPointerClickHandler
+public class InventoryItemClickDetail : MonoBehaviour, IPointerClickHandler,
+    IPointerEnterHandler, IPointerExitHandler
 {
     [Header("Detail Panel")]
     [SerializeField] private InventoryItemDetailPanel detailPanel;
@@ -28,10 +29,18 @@ public class InventoryItemClickDetail : MonoBehaviour, IPointerClickHandler
     [SerializeField] private bool onlyLeftClick = true;
     [SerializeField] private bool ignoreEmptyItem = true;
 
+    [Header("收集圖片放大查看")]
+    [SerializeField] private bool enlargeCollectOnClick = true;
+    [SerializeField] private string collectionHoverText = "點擊放大查看";
+
+    private InventoryCollectionPreview collectionPreview;
+
     public UnityEvent onSelected;
 
     public void OnPointerClick(PointerEventData eventData)
     {
+        if (eventData.dragging) return;
+
         if (onlyLeftClick && eventData.button != PointerEventData.InputButton.Left)
         {
             return;
@@ -40,8 +49,47 @@ public class InventoryItemClickDetail : MonoBehaviour, IPointerClickHandler
         Select();
     }
 
+    public void OnPointerEnter(PointerEventData eventData)
+    {
+        ItemData collectedItem;
+        if (eventData.dragging || !TryGetCollectionItem(out collectedItem)) return;
+        collectionPreview = InventoryCollectionPreview.GetOrCreate(this);
+        if (collectionPreview != null)
+            collectionPreview.ShowHint(this, collectionHoverText, eventData.position);
+    }
+
+    public void OnPointerExit(PointerEventData eventData)
+    {
+        if (collectionPreview != null) collectionPreview.HideHintFor(this);
+    }
+
+    private void OnDisable()
+    {
+        if (collectionPreview != null) collectionPreview.HideFor(this);
+    }
+
+    private bool TryGetCollectionItem(out ItemData item)
+    {
+        item = itemDataObject as ItemData;
+        return enlargeCollectOnClick && readFromItemDataObject && item != null
+            && item.pageType == ItemPageType.Collect
+            && (item.itemPhoto != null || item.itemIcon != null);
+    }
+
     public void Select()
     {
+        ItemData collectedItem;
+        if (TryGetCollectionItem(out collectedItem))
+        {
+            collectionPreview = InventoryCollectionPreview.GetOrCreate(this);
+            if (collectionPreview != null)
+            {
+                collectionPreview.Show(this, collectedItem);
+                onSelected?.Invoke();
+                return;
+            }
+        }
+
         if (detailPanel == null)
         {
             detailPanel = FindDetailPanelForThisPage();
@@ -79,11 +127,14 @@ public class InventoryItemClickDetail : MonoBehaviour, IPointerClickHandler
 
     public void SetItemDataObject(UnityEngine.Object newItemDataObject)
     {
+        if (itemDataObject != newItemDataObject && collectionPreview != null)
+            collectionPreview.HideFor(this);
         itemDataObject = newItemDataObject;
     }
 
     public void ClearItem()
     {
+        if (collectionPreview != null) collectionPreview.HideFor(this);
         itemName = "";
         useDescription = "";
         itemInfo = "";

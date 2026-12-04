@@ -348,7 +348,7 @@ Transform:
   m_GameObject: {fileID: 119940124}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 55.82, y: -5.33, z: 0}
+  m_LocalPosition: {x: 55.7, y: -5.33, z: 0}
   m_LocalScale: {x: 1.89, y: 1.89, z: 1.89}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -765,8 +765,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 586.5, y: -38.369995}
-  m_SizeDelta: {x: 1106, y: 71}
+  m_AnchoredPosition: {x: 1107.9373, y: -69.557}
+  m_SizeDelta: {x: 421.2362, y: 139.11}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &157440072
 MonoBehaviour:
@@ -1495,7 +1495,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: -749864309, guid: ae03650196916484292f80c8abfd73fe, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -1522,7 +1522,7 @@ RectTransform:
   m_GameObject: {fileID: 334526891}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.80908, y: 0.80908, z: 0.80908}
+  m_LocalScale: {x: 0.555968, y: 0.49278075, z: 0.6317459}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 157440071}
@@ -1530,10 +1530,10 @@ RectTransform:
   - {fileID: 1381439202}
   m_Father: {fileID: 781883844}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0}
-  m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: -500, y: 20.565979}
-  m_SizeDelta: {x: 1500, y: 335}
+  m_AnchorMin: {x: 1, y: 0}
+  m_AnchorMax: {x: 1, y: 0}
+  m_AnchoredPosition: {x: -1022, y: 1}
+  m_SizeDelta: {x: 1919.5, y: 508.0516}
   m_Pivot: {x: 0, y: 0}
 --- !u!1 &357282610
 GameObject:
@@ -3016,14 +3016,14 @@ RectTransform:
   m_GameObject: {fileID: 433014773}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.1741999, y: 1.2068099, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 334526896}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: 250, y: 202}
+  m_AnchoredPosition: {x: -319, y: 242}
   m_SizeDelta: {x: 357, y: 435}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &433014775
@@ -3239,7 +3239,7 @@ MonoBehaviour:
   Butter: {fileID: 1414207121}
   flowchart: {fileID: 1787388987}
   blockName: "\u6700\u5F8C\u8C93\u54AA\u5C0D\u8A71"
-  interactkey: 114
+  interactkey: 101
   isplayerInRange: 0
   interactionStateKey: 
   objectsActiveAfterInteraction: []
@@ -4389,7 +4389,7 @@ MonoBehaviour:
   scrollPos: {x: 0, y: -2.4000015}
   variablesScrollPos: {x: 0, y: 0}
   variablesExpanded: 1
-  blockViewHeight: 285.6
+  blockViewHeight: 356.80002
   zoom: 1
   scrollViewRect:
     serializedVersion: 2
@@ -4399,8 +4399,7 @@ MonoBehaviour:
     height: 859
   selectedBlocks:
   - {fileID: 602886359}
-  selectedCommands:
-  - {fileID: 602886358}
+  selectedCommands: []
   variables: []
   description: 
   stepPause: 0
@@ -4438,7 +4437,7 @@ MonoBehaviour:
   waitForClick: 1
   stopVoiceover: 1
   waitForVO: 0
-  setSayDialog: {fileID: 0}
+  setSayDialog: {fileID: 781883839}
 --- !u!114 &602886359
 MonoBehaviour:
   m_ObjectHideFlags: 2
@@ -4453,8 +4452,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Fungus::Fungus.Block
   nodeRect:
     serializedVersion: 2
-    x: 390.40002
-    y: 78
+    x: 386.4
+    y: 76.399994
     width: 144.352
     height: 40
   tint: {r: 1, g: 1, b: 1, a: 1}
@@ -4509,7 +4508,7 @@ MonoBehaviour:
   waitForClick: 1
   stopVoiceover: 1
   waitForVO: 0
-  setSayDialog: {fileID: 0}
+  setSayDialog: {fileID: 781883839}
 --- !u!114 &602886362
 MonoBehaviour:
   m_ObjectHideFlags: 2
@@ -4536,7 +4535,7 @@ MonoBehaviour:
   waitForClick: 1
   stopVoiceover: 1
   waitForVO: 0
-  setSayDialog: {fileID: 0}
+  setSayDialog: {fileID: 781883839}
 --- !u!114 &602886363
 MonoBehaviour:
   m_ObjectHideFlags: 2
@@ -4577,7 +4576,7 @@ MonoBehaviour:
   waitForClick: 1
   stopVoiceover: 1
   waitForVO: 0
-  setSayDialog: {fileID: 0}
+  setSayDialog: {fileID: 781883839}
 --- !u!114 &602886365
 MonoBehaviour:
   m_ObjectHideFlags: 2
@@ -4604,7 +4603,7 @@ MonoBehaviour:
   waitForClick: 1
   stopVoiceover: 1
   waitForVO: 0
-  setSayDialog: {fileID: 0}
+  setSayDialog: {fileID: 781883839}
 --- !u!114 &602886366
 MonoBehaviour:
   m_ObjectHideFlags: 2
@@ -4631,7 +4630,7 @@ MonoBehaviour:
   waitForClick: 1
   stopVoiceover: 1
   waitForVO: 0
-  setSayDialog: {fileID: 0}
+  setSayDialog: {fileID: 781883839}
 --- !u!114 &602886367
 MonoBehaviour:
   m_ObjectHideFlags: 2
@@ -4658,7 +4657,7 @@ MonoBehaviour:
   waitForClick: 1
   stopVoiceover: 1
   waitForVO: 0
-  setSayDialog: {fileID: 0}
+  setSayDialog: {fileID: 781883839}
 --- !u!114 &602886368
 MonoBehaviour:
   m_ObjectHideFlags: 2
@@ -4685,7 +4684,7 @@ MonoBehaviour:
   waitForClick: 1
   stopVoiceover: 1
   waitForVO: 0
-  setSayDialog: {fileID: 0}
+  setSayDialog: {fileID: 781883839}
 --- !u!114 &602886369
 MonoBehaviour:
   m_ObjectHideFlags: 2
@@ -4712,7 +4711,7 @@ MonoBehaviour:
   waitForClick: 1
   stopVoiceover: 1
   waitForVO: 0
-  setSayDialog: {fileID: 0}
+  setSayDialog: {fileID: 781883839}
 --- !u!114 &602886370
 MonoBehaviour:
   m_ObjectHideFlags: 2
@@ -4743,8 +4742,8 @@ MonoBehaviour:
   indentLevel: 0
   storyText: "\u79FB\u52D5\u6ED1\u9F20\u7784\u6E96\uFF0C\u8B93\u5B83\u9032\u5165\u7167\u5C04\u7BC4\u570D\uFF0C\u518D\u9EDE\u4E00\u4E0B\u6ED1\u9F20\u5DE6\u9375\u3002\n"
   description: 
-  character: {fileID: 0}
-  portrait: {fileID: 0}
+  character: {fileID: 1632074145}
+  portrait: {fileID: -613244693, guid: 542226bb48ebfa542ba72aab4a21ab88, type: 3}
   voiceOverClip: {fileID: 0}
   showAlways: 1
   showCount: 1
@@ -4753,7 +4752,7 @@ MonoBehaviour:
   waitForClick: 1
   stopVoiceover: 1
   waitForVO: 0
-  setSayDialog: {fileID: 0}
+  setSayDialog: {fileID: 781883839}
 --- !u!114 &602886372
 MonoBehaviour:
   m_ObjectHideFlags: 2
@@ -4770,8 +4769,8 @@ MonoBehaviour:
   indentLevel: 0
   storyText: "\u6309\u4E0BF\u9375  \u7167\u5C04\u4ED6\u5427"
   description: 
-  character: {fileID: 0}
-  portrait: {fileID: 0}
+  character: {fileID: 1632074145}
+  portrait: {fileID: -613244693, guid: 542226bb48ebfa542ba72aab4a21ab88, type: 3}
   voiceOverClip: {fileID: 0}
   showAlways: 1
   showCount: 1
@@ -4780,7 +4779,7 @@ MonoBehaviour:
   waitForClick: 1
   stopVoiceover: 1
   waitForVO: 0
-  setSayDialog: {fileID: 0}
+  setSayDialog: {fileID: 781883839}
 --- !u!114 &602886373
 MonoBehaviour:
   m_ObjectHideFlags: 2
@@ -4797,8 +4796,8 @@ MonoBehaviour:
   indentLevel: 0
   storyText: "\u770B\u8D77\u4F86\u56E0\u8A72\u662F\u9019\u96BB\u9ED1\u8C93\u5167\u5FC3\u57F7\u5FF5\u5E7B\u5316\u7684\u751F\u7269"
   description: 
-  character: {fileID: 0}
-  portrait: {fileID: 0}
+  character: {fileID: 1632074145}
+  portrait: {fileID: -613244693, guid: 542226bb48ebfa542ba72aab4a21ab88, type: 3}
   voiceOverClip: {fileID: 0}
   showAlways: 1
   showCount: 1
@@ -4807,7 +4806,7 @@ MonoBehaviour:
   waitForClick: 1
   stopVoiceover: 1
   waitForVO: 0
-  setSayDialog: {fileID: 0}
+  setSayDialog: {fileID: 781883839}
 --- !u!114 &602886374
 MonoBehaviour:
   m_ObjectHideFlags: 2
@@ -4834,7 +4833,7 @@ MonoBehaviour:
   waitForClick: 1
   stopVoiceover: 1
   waitForVO: 0
-  setSayDialog: {fileID: 0}
+  setSayDialog: {fileID: 781883839}
 --- !u!114 &602886375
 MonoBehaviour:
   m_ObjectHideFlags: 2
@@ -4849,8 +4848,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Fungus::Fungus.Block
   nodeRect:
     serializedVersion: 2
-    x: 227.19998
-    y: 84.40001
+    x: 254.4
+    y: 75.60001
     width: 130.832
     height: 40
   tint: {r: 1, g: 1, b: 1, a: 1}
@@ -4882,8 +4881,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   nodeRect:
     serializedVersion: 2
-    x: 68.600006
-    y: 90.00001
+    x: 112.60002
+    y: 72.4
     width: 136.664
     height: 40
   tint: {r: 1, g: 1, b: 1, a: 1}
@@ -12763,6 +12762,14 @@ MonoBehaviour:
   photoDamage: 20
   photoHitInvincibility: 0.1
   showAimPreview: 1
+  rangeExpandDuration: 0.35
+  rangeRetractDuration: 0.25
+  circleDepthScale: 0.36
+  floorTiles:
+  - {fileID: 1965143247}
+  - {fileID: 1432984780}
+  - {fileID: 119940126}
+  floorHeightFraction: 0.3715
   flashTexture: {fileID: 0}
   flashDuration: 0.12
   shutterSound: {fileID: 0}
@@ -12895,7 +12902,7 @@ RectTransform:
   m_GameObject: {fileID: 975525881}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.65359, y: 0.65359, z: 0.65359}
+  m_LocalScale: {x: 0.5288066, y: 0.5288066, z: 0.5288066}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1305575811}
@@ -12903,7 +12910,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 98, y: -76}
+  m_AnchoredPosition: {x: 102, y: -77}
   m_SizeDelta: {x: 840, y: 300}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &975525883
@@ -15488,7 +15495,7 @@ Transform:
   m_GameObject: {fileID: 1204216592}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 36.75, y: 2.48, z: 0}
+  m_LocalPosition: {x: 36.3, y: 2.48, z: 0}
   m_LocalScale: {x: 1.4249561, y: 1.4249561, z: 1.4249561}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -16438,8 +16445,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 0.78700006}
-  m_AnchoredPosition: {x: 3, y: 14.130005}
-  m_SizeDelta: {x: -61, y: -63}
+  m_AnchoredPosition: {x: -199.16687, y: -6.524994}
+  m_SizeDelta: {x: -749.0288, y: -48.749}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1381439203
 MonoBehaviour:
@@ -16474,7 +16481,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -16482,13 +16489,13 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 79197ecfbc3a4294a89ce589dac02cf2, type: 3}
-    m_FontSize: 45
+    m_Font: {fileID: 12800000, guid: cddb2241c25ca3740a490b358a3f1baf, type: 3}
+    m_FontSize: 66
     m_FontStyle: 0
     m_BestFit: 0
     m_MinSize: 4
-    m_MaxSize: 50
-    m_Alignment: 0
+    m_MaxSize: 173
+    m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
     m_HorizontalOverflow: 0
@@ -16735,7 +16742,7 @@ SpriteRenderer:
   m_SortingLayer: 6
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -8950883752861886050, guid: e688f240b3a277e4eb4b3f1c4efe98b1,
+  m_Sprite: {fileID: -2224474878120320963, guid: c6adaeeea3f52a74cbc7b3394595af54,
     type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -17067,8 +17074,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 412, y: 0}
-  m_SizeDelta: {x: 200, y: 50}
+  m_AnchoredPosition: {x: 426.98865, y: 26.230286}
+  m_SizeDelta: {x: 334.8987, y: 102.4606}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1531415444
 MonoBehaviour:
@@ -17092,8 +17099,9 @@ MonoBehaviour:
       m_Calls: []
   m_text: New Text
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 032f562a2e911214d8b50e9b276bc3a1, type: 2}
+  m_sharedMaterial: {fileID: -5575827672327928180, guid: 032f562a2e911214d8b50e9b276bc3a1,
+    type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -17117,15 +17125,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 25
+  m_fontSizeBase: 25
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -19517,7 +19525,7 @@ MonoBehaviour:
   - {fileID: 1832477058}
   - {fileID: 1328962531}
   - {fileID: 1204216593}
-  parallaxFactor: 0.1
+  parallaxFactor: 0
   pieceWidth: 25
 --- !u!4 &1920517330
 Transform:
@@ -20452,7 +20460,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -736, y: 192}
+  m_AnchoredPosition: {x: -754, y: 235}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!225 &2109533310
